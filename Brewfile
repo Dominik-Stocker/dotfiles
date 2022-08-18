@@ -1,0 +1,18 @@
+tap "homebrew/cask"
+
+brew "neovim"
+brew "tmux"
+brew "ripgrep"
+brew "fd"
+brew "fzf"
+brew "jq"
+brew "gh"
+brew "node"
+brew "python@3.11"
+brew "go"
+brew "kubectl"
+brew "docker"
+
+cask "iterm2"
+cask "visual-studio-code"
+cask "firefox"
