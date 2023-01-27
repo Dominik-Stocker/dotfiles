@@ -4,6 +4,7 @@
 [core]
     editor = nvim
     autocrlf = input
+    pager = delta
 [pull]
     rebase = true
 [init]
@@ -12,4 +13,9 @@
     st = status
     co = checkout
     br = branch
-    lg = log --oneline --graph --decorate
+    lg = log --oneline --graph --decorate --all
+    unstage = reset HEAD --
+    amend = commit --amend --no-edit
+[delta]
+    navigate = true
+    side-by-side = true
