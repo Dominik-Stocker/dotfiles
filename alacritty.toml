@@ -1,0 +1,11 @@
+[window]
+decorations = "Full"
+opacity = 0.95
+
+[font]
+normal = { family = "JetBrains Mono", style = "Regular" }
+size = 13.0
+
+[colors.primary]
+background = "#1e1e2e"
+foreground = "#cdd6f4"
